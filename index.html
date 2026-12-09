@@ -151,6 +151,8 @@
     .service .word { font-family: var(--display); font-style: italic; font-size: 1.15rem; color: var(--gold); }
     .service h3 { margin: 14px 0; }
     .service p { color: #c3cdc6; font-size: 1rem; }
+    .service-link { display: inline-block; margin-top: 18px; padding: 8px 0; color: var(--gold-pale); font-weight: 600; border-bottom: 1px solid rgba(227,207,160,.45); }
+    .service-link:hover { border-color: var(--gold-pale); }
 
     /* Scottsdale film */
     .film { padding: 120px 0 0; background: var(--paper); }
@@ -172,6 +174,8 @@
     .listing-body .where { color: var(--muted); margin-top: 8px; }
     .price { font-family: var(--display); font-size: 2.3rem; color: var(--pine); margin: 26px 0 6px; }
     .facts { display: flex; gap: 26px; padding: 18px 0; margin-bottom: 28px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: .95rem; color: var(--muted); }
+    .listing-calc { margin-top: 16px; }
+    .listing-calc a { color: var(--gold-ink); font-weight: 600; border-bottom: 1px solid currentColor; padding: 6px 0; }
     .facts b { display: block; font: 400 1.5rem var(--display); color: var(--ink); }
 
     /* Approach */
@@ -260,8 +264,15 @@
     .footer-socials a:hover { background: var(--gold); color: var(--pine-deep); }
     .legal { margin-top: 54px; padding-top: 24px; border-top: 1px solid rgba(194,162,90,.25); font-size: .82rem; color: #8f9c94; }
 
+    @media (max-width: 1180px) {
+      .site-nav .wrap { gap: 18px; }
+      .links { gap: 18px; font-size: .9rem; }
+      .brand-group { gap: 14px; }
+      .brokered { padding-left: 14px; }
+      .nav-cta { padding-left: 18px; padding-right: 18px; }
+    }
     @media (max-width: 960px) {
-      .links { gap: 20px; }
+      .links { gap: 14px; }
       .agent-grid, .approach-grid, .videos-grid { gap: 50px; }
       .videos-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr 1fr; }
@@ -271,6 +282,14 @@
       .review-grid { grid-template-columns: 1fr 1fr; }
       .review, .review:not(:nth-child(3n+1)) { padding: 32px 28px 34px 0; border-left: 0; }
       .review:nth-child(even) { padding-left: 28px; border-left: 1px solid var(--line); }
+    }
+    @media (max-width: 900px) {
+      .nav-cta { display: none; }
+      .menu-toggle { display: grid; place-items: center; }
+      .links { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: var(--paper); border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px rgba(10,29,24,.14); font-size: 1.05rem; }
+      .links.open { display: flex; }
+      .links a { padding: 16px 32px; border: 0; border-top: 1px solid var(--line); }
+      .links .menu-cta { display: block; color: var(--gold-ink); font-weight: 600; }
     }
     @media (max-width: 760px) {
       body { font-size: 16px; }
@@ -348,6 +367,7 @@
       <a href="#about">About</a>
       <a href="#help">Services</a>
       <a href="1717-e-union-hills-unit-2023.html">Featured listing</a>
+      <a href="payment-calculator.html">Calculator</a>
       <a href="#videos">Media</a>
       <a href="#contact">Connect</a>
       <a class="menu-cta" href="https://calendar.app.google/7j167mW7zFBQFGzy7" target="_blank" rel="noopener">Book a call</a>
@@ -403,7 +423,7 @@
         <a href="#contact" class="button ghost">Start a conversation</a>
       </div>
       <div class="service-cols">
-        <article class="service"><div class="word">Buy</div><h3>Find your place.</h3><p>A clear search strategy, honest perspective, and sharp negotiating when the right home appears.</p></article>
+        <article class="service"><div class="word">Buy</div><h3>Find your place.</h3><p>A clear search strategy, honest perspective, and sharp negotiating when the right home appears.</p><a class="service-link" href="payment-calculator.html">Estimate your monthly payment</a></article>
         <article class="service"><div class="word">Sell</div><h3>Sell with intent.</h3><p>Position your home beautifully, price it thoughtfully, and tell a story that brings the right buyers in.</p></article>
         <article class="service"><div class="word">Invest</div><h3>Build your future.</h3><p>Make practical, informed decisions about Arizona real estate opportunities that fit your bigger picture.</p></article>
       </div>
@@ -433,6 +453,7 @@
           <span class="text-link">Tour the home</span>
         </div>
       </a>
+      <p class="listing-calc"><a href="payment-calculator.html?price=299000">Estimate the monthly payment on this home</a></p>
     </div></section>
 
     <section class="approach"><div class="wrap approach-grid">
