@@ -35,8 +35,8 @@ export default {
       ].filter(Boolean);
       const payload = {
         source: data.gclid || data.utmSource === 'google'
-          ? 'Google Ads - 1717 E Union Hills'
-          : 'cjxrealty.com',
+          ? `Google Ads - ${data.adsLabel || '1717 E Union Hills'}`
+          : data.adsLabel ? `cjxrealty.com - ${data.adsLabel}` : 'cjxrealty.com',
         system: 'CJX Website',
         type: data.type || 'General Inquiry',
         message: messageParts.join('\n'),
