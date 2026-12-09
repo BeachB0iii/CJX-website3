@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
-    :root { --pine: #0f2a23; --pine-deep: #0a1d18; --gold: #c2a25a; --gold-pale: #e3cfa0; --gold-ink: #8a6d2c; --ivory: #f7f3e8; --paper: #fffdf7; --ink: #1a2420; --muted: #5c6a62; --line: #ddd5c0; }
+    :root { --pine: #0f2a23; --pine-deep: #0a1d18; --gold: #c2a25a; --gold-pale: #e3cfa0; --gold-ink: #836726; --ivory: #f7f3e8; --paper: #fffdf7; --ink: #1a2420; --muted: #5c6a62; --line: #ddd5c0; }
     * { box-sizing: border-box; }
     body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.7 'Hanken Grotesk', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
     a { color: var(--gold-ink); }
@@ -21,9 +21,12 @@
     .brand-group { display: flex; align-items: center; gap: 18px; }
     .brand-group > a img { width: 62px; height: 58px; object-fit: contain; display: block; }
     .brokered { display: flex; flex-direction: column; gap: 5px; padding-left: 18px; border-left: 1px solid var(--line); height: auto !important; }
-    .brokered span { font-size: .72rem; font-weight: 500; color: var(--muted); line-height: 1; }
+    .brokered span { font-size: .78rem; font-weight: 500; color: var(--muted); line-height: 1; }
     .brokered img { height: 17px; width: auto; display: block; }
     .back { font-weight: 600; text-decoration: none; padding: 12px 0; }
+    .skip { position: absolute; left: 16px; top: -80px; z-index: 100; padding: 12px 18px; background: var(--pine); color: var(--ivory); font-weight: 600; }
+    .skip:focus { top: 12px; }
+    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
     header.title { background: var(--pine); color: var(--ivory); padding: 72px 0 64px; }
     header.title div, main { max-width: 760px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
     h1, h2 { font-family: 'Bodoni Moda', 'Didot', 'Times New Roman', serif; font-weight: 400; line-height: 1.1; margin: 0; }
@@ -42,6 +45,7 @@
   </style>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <nav class="bar" aria-label="Main"><div>
     <span class="brand-group">
       <a href="/" aria-label="CJX Real Estate home"><img src="assets-cjx-wordmark.png" alt="CJX Real Estate" width="62" height="58"></a>
@@ -55,7 +59,7 @@
     <p>Last updated November 14, 2026</p>
   </div></header>
 
-  <main>
+  <main id="main">
     <div class="summary">
       <p><strong>The short version:</strong> when you fill out a form on this site, I use what you send to contact you about your real estate question. I don’t sell your information or hand my contact list to anyone. The few companies that help me run the site are listed below, along with what each one receives.</p>
     </div>
@@ -127,6 +131,6 @@
     <a href="tel:+14805317991">480-531-7991</a></p>
   </main>
 
-  <footer>© 2026 CJX Real Estate. Equal Housing Opportunity. <a href="/">cjxrealty.com</a></footer>
+  <footer>© 2026 CJX Real Estate. Equal Housing Opportunity. <a href="/" style="display:inline-block;padding:12px 0">cjxrealty.com</a></footer>
 </body>
 </html>
