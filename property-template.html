@@ -91,6 +91,8 @@
     .l-tour p:not(.kicker) { color: #c3cdc6; margin-top: 20px; max-width: 36ch; }
     .video-frame { aspect-ratio: 16 / 9; background: var(--pine-deep); border: 1px solid rgba(194,162,90,.35); }
     .video-frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+    .video-frame.vertical { aspect-ratio: 9 / 16; width: min(100%, 380px); justify-self: center; }
+    @media (min-width: 961px) { .l-tour-grid:has(.vertical) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 
     .l-inquire { background: var(--ivory); padding: 112px 0; }
     .l-inquire-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: start; }
