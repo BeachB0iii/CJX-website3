@@ -44,6 +44,8 @@
     .l-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,29,24,.25) 0%, rgba(10,29,24,.35) 40%, rgba(10,29,24,.92) 100%); }
     .l-hero .wrap { position: relative; z-index: 2; width: 100%; padding-top: 120px; padding-bottom: 60px; }
     .l-hero .place { font-weight: 500; color: var(--ivory); margin-bottom: 16px; display: inline-block; padding: 7px 12px; background: rgba(10,29,24,.7); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); text-shadow: none; }
+    .hero-badge { display: block; margin: -4px 0 18px; background: var(--gold); color: var(--pine-deep); }
+    .glance-badge { margin: -6px 0 18px; }
     .l-hero h1 { font-size: clamp(2.7rem, 6vw, 5.4rem); max-width: 14ch; text-shadow: 0 2px 24px rgba(10,29,24,.35); }
     .l-hero .city { margin-top: 12px; font-size: 1.1rem; color: #e9e6da; }
     .l-hero-foot { display: flex; align-items: flex-end; justify-content: space-between; gap: 40px; margin-top: 34px; padding-top: 28px; border-top: 1px solid rgba(227,207,160,.35); }
@@ -181,6 +183,7 @@
   <main id="main">
     <section class="l-hero" style="background-image:url('assets-1717-05.jpg')"><div class="wrap">
       <p class="place">Central Scottsdale, active listing</p>
+      
       <h1>12345 N Example Rd #101</h1>
       <p class="city">Scottsdale, AZ 85250</p>
       <div class="l-hero-foot">
@@ -206,6 +209,7 @@
       <aside class="glance" aria-label="Listing details">
         <p class="kicker">At a glance</p>
         <p class="price">$1,250,000</p>
+        
         <dl><div><dt>Bedrooms</dt><dd>4</dd></div><div><dt>Bathrooms</dt><dd>3</dd></div><div><dt>Living area</dt><dd>2,450 sq. ft.</dd></div><div><dt>Year built</dt><dd>2021</dd></div><div><dt>Property type</dt><dd>Single-family home</dd></div><div><dt>MLS</dt><dd>0000000</dd></div></dl>
         <a class="button dark" href="#inquire">Request a private tour</a>
         <p class="listing-calc"><a href="payment-calculator.html?price=1250000">Estimate your monthly payment</a></p>
